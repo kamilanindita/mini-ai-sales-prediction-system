@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+**/node_modules/
+**/venv/
+**/__pycache__/
+
+# Build outputs
+dist/
+**/dist/
+build/
+*.egg-info/
+
+# Databases and environment
+*.db
+.env
+.venv
+venv/
+ENV/
+
+# Python artifacts
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# OS and IDEs
+.DS_Store
+.vscode/
+.idea/
+
+# Data
+data/*.csv
+data/*.json
+!data/README.md
